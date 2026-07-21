@@ -1,0 +1,82 @@
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.team-card {
+  border-top: 1px solid var(--line);
+  padding: 1rem 0;
+}
+
+.team-card header {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.team-card h3 {
+  margin: 0;
+  color: #f4fff8;
+  font-size: 1.05rem;
+}
+
+.team-meta {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.team-card header strong {
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+}
+
+.team-mods {
+  margin: 0.55rem 0 0.75rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.team-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.team-card li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.28rem 0;
+  font-size: 0.88rem;
+}
+
+.team-card li em {
+  font-style: normal;
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin-left: 0.35rem;
+}
+
+.team-card li strong {
+  color: var(--neon);
+  font-variant-numeric: tabular-nums;
+}
+
+.team-card .empty {
+  color: var(--muted);
+}
+
+.sim-label input {
+  background: rgba(7, 24, 15, 0.9);
+  color: var(--fog);
+  border: 1px solid var(--line);
+  padding: 0.7rem 0.85rem;
+  min-width: 9rem;
+}

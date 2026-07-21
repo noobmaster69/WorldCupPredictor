@@ -1,0 +1,63 @@
+{
+  "teams": [
+    {"id": "MEX", "name": "Mexico", "confederation": "CONCACAF", "fifa_rank": 16, "elo": 1810, "attack": 1.55, "defense": 1.05, "host_boost": 0.08},
+    {"id": "KOR", "name": "Korea Republic", "confederation": "AFC", "fifa_rank": 22, "elo": 1725, "attack": 1.35, "defense": 1.15, "host_boost": 0},
+    {"id": "RSA", "name": "South Africa", "confederation": "CAF", "fifa_rank": 60, "elo": 1580, "attack": 1.05, "defense": 1.35, "host_boost": 0},
+    {"id": "CZE", "name": "Czechia", "confederation": "UEFA", "fifa_rank": 43, "elo": 1685, "attack": 1.25, "defense": 1.20, "host_boost": 0},
+
+    {"id": "CAN", "name": "Canada", "confederation": "CONCACAF", "fifa_rank": 29, "elo": 1705, "attack": 1.30, "defense": 1.18, "host_boost": 0.08},
+    {"id": "SUI", "name": "Switzerland", "confederation": "UEFA", "fifa_rank": 18, "elo": 1785, "attack": 1.45, "defense": 1.00, "host_boost": 0},
+    {"id": "QAT", "name": "Qatar", "confederation": "AFC", "fifa_rank": 56, "elo": 1605, "attack": 1.10, "defense": 1.30, "host_boost": 0},
+    {"id": "BIH", "name": "Bosnia and Herzegovina", "confederation": "UEFA", "fifa_rank": 71, "elo": 1620, "attack": 1.20, "defense": 1.28, "host_boost": 0},
+
+    {"id": "BRA", "name": "Brazil", "confederation": "CONMEBOL", "fifa_rank": 5, "elo": 1985, "attack": 2.05, "defense": 0.85, "host_boost": 0},
+    {"id": "MAR", "name": "Morocco", "confederation": "CAF", "fifa_rank": 8, "elo": 1855, "attack": 1.55, "defense": 0.90, "host_boost": 0},
+    {"id": "SCO", "name": "Scotland", "confederation": "UEFA", "fifa_rank": 38, "elo": 1695, "attack": 1.25, "defense": 1.15, "host_boost": 0},
+    {"id": "HAI", "name": "Haiti", "confederation": "CONCACAF", "fifa_rank": 83, "elo": 1485, "attack": 0.90, "defense": 1.50, "host_boost": 0},
+
+    {"id": "USA", "name": "United States", "confederation": "CONCACAF", "fifa_rank": 11, "elo": 1835, "attack": 1.60, "defense": 1.00, "host_boost": 0.10},
+    {"id": "PAR", "name": "Paraguay", "confederation": "CONMEBOL", "fifa_rank": 35, "elo": 1710, "attack": 1.25, "defense": 1.10, "host_boost": 0},
+    {"id": "AUS", "name": "Australia", "confederation": "AFC", "fifa_rank": 24, "elo": 1715, "attack": 1.30, "defense": 1.12, "host_boost": 0},
+    {"id": "TUR", "name": "Türkiye", "confederation": "UEFA", "fifa_rank": 26, "elo": 1740, "attack": 1.40, "defense": 1.10, "host_boost": 0},
+
+    {"id": "GER", "name": "Germany", "confederation": "UEFA", "fifa_rank": 10, "elo": 1905, "attack": 1.90, "defense": 0.92, "host_boost": 0},
+    {"id": "ECU", "name": "Ecuador", "confederation": "CONMEBOL", "fifa_rank": 23, "elo": 1755, "attack": 1.35, "defense": 1.05, "host_boost": 0},
+    {"id": "CIV", "name": "Côte d'Ivoire", "confederation": "CAF", "fifa_rank": 39, "elo": 1675, "attack": 1.30, "defense": 1.18, "host_boost": 0},
+    {"id": "CUW", "name": "Curaçao", "confederation": "CONCACAF", "fifa_rank": 90, "elo": 1455, "attack": 0.85, "defense": 1.55, "host_boost": 0},
+
+    {"id": "NED", "name": "Netherlands", "confederation": "UEFA", "fifa_rank": 7, "elo": 1925, "attack": 1.95, "defense": 0.88, "host_boost": 0},
+    {"id": "JPN", "name": "Japan", "confederation": "AFC", "fifa_rank": 19, "elo": 1770, "attack": 1.45, "defense": 1.00, "host_boost": 0},
+    {"id": "TUN", "name": "Tunisia", "confederation": "CAF", "fifa_rank": 47, "elo": 1635, "attack": 1.10, "defense": 1.15, "host_boost": 0},
+    {"id": "SWE", "name": "Sweden", "confederation": "UEFA", "fifa_rank": 42, "elo": 1690, "attack": 1.30, "defense": 1.12, "host_boost": 0},
+
+    {"id": "BEL", "name": "Belgium", "confederation": "UEFA", "fifa_rank": 6, "elo": 1885, "attack": 1.85, "defense": 0.95, "host_boost": 0},
+    {"id": "IRN", "name": "IR Iran", "confederation": "AFC", "fifa_rank": 20, "elo": 1735, "attack": 1.25, "defense": 1.05, "host_boost": 0},
+    {"id": "EGY", "name": "Egypt", "confederation": "CAF", "fifa_rank": 33, "elo": 1680, "attack": 1.25, "defense": 1.10, "host_boost": 0},
+    {"id": "NZL", "name": "New Zealand", "confederation": "OFC", "fifa_rank": 88, "elo": 1495, "attack": 0.95, "defense": 1.45, "host_boost": 0},
+
+    {"id": "ESP", "name": "Spain", "confederation": "UEFA", "fifa_rank": 2, "elo": 2045, "attack": 2.15, "defense": 0.78, "host_boost": 0},
+    {"id": "URU", "name": "Uruguay", "confederation": "CONMEBOL", "fifa_rank": 14, "elo": 1825, "attack": 1.50, "defense": 0.95, "host_boost": 0},
+    {"id": "KSA", "name": "Saudi Arabia", "confederation": "AFC", "fifa_rank": 54, "elo": 1615, "attack": 1.15, "defense": 1.28, "host_boost": 0},
+    {"id": "CPV", "name": "Cape Verde", "confederation": "CAF", "fifa_rank": 68, "elo": 1565, "attack": 1.05, "defense": 1.30, "host_boost": 0},
+
+    {"id": "FRA", "name": "France", "confederation": "UEFA", "fifa_rank": 3, "elo": 2025, "attack": 2.20, "defense": 0.80, "host_boost": 0},
+    {"id": "SEN", "name": "Senegal", "confederation": "CAF", "fifa_rank": 17, "elo": 1780, "attack": 1.50, "defense": 1.00, "host_boost": 0},
+    {"id": "NOR", "name": "Norway", "confederation": "UEFA", "fifa_rank": 32, "elo": 1760, "attack": 1.70, "defense": 1.08, "host_boost": 0},
+    {"id": "IRQ", "name": "Iraq", "confederation": "AFC", "fifa_rank": 58, "elo": 1590, "attack": 1.05, "defense": 1.32, "host_boost": 0},
+
+    {"id": "ARG", "name": "Argentina", "confederation": "CONMEBOL", "fifa_rank": 1, "elo": 2060, "attack": 2.10, "defense": 0.82, "host_boost": 0},
+    {"id": "AUT", "name": "Austria", "confederation": "UEFA", "fifa_rank": 25, "elo": 1745, "attack": 1.40, "defense": 1.05, "host_boost": 0},
+    {"id": "ALG", "name": "Algeria", "confederation": "CAF", "fifa_rank": 34, "elo": 1700, "attack": 1.30, "defense": 1.12, "host_boost": 0},
+    {"id": "JOR", "name": "Jordan", "confederation": "AFC", "fifa_rank": 65, "elo": 1575, "attack": 1.00, "defense": 1.35, "host_boost": 0},
+
+    {"id": "POR", "name": "Portugal", "confederation": "UEFA", "fifa_rank": 6, "elo": 1935, "attack": 1.95, "defense": 0.88, "host_boost": 0},
+    {"id": "COL", "name": "Colombia", "confederation": "CONMEBOL", "fifa_rank": 12, "elo": 1815, "attack": 1.55, "defense": 0.98, "host_boost": 0},
+    {"id": "UZB", "name": "Uzbekistan", "confederation": "AFC", "fifa_rank": 55, "elo": 1600, "attack": 1.10, "defense": 1.28, "host_boost": 0},
+    {"id": "COD", "name": "DR Congo", "confederation": "CAF", "fifa_rank": 61, "elo": 1585, "attack": 1.15, "defense": 1.30, "host_boost": 0},
+
+    {"id": "ENG", "name": "England", "confederation": "UEFA", "fifa_rank": 4, "elo": 1995, "attack": 2.05, "defense": 0.85, "host_boost": 0},
+    {"id": "CRO", "name": "Croatia", "confederation": "UEFA", "fifa_rank": 13, "elo": 1805, "attack": 1.45, "defense": 0.95, "host_boost": 0},
+    {"id": "PAN", "name": "Panama", "confederation": "CONCACAF", "fifa_rank": 33, "elo": 1645, "attack": 1.10, "defense": 1.22, "host_boost": 0},
+    {"id": "GHA", "name": "Ghana", "confederation": "CAF", "fifa_rank": 72, "elo": 1610, "attack": 1.20, "defense": 1.25, "host_boost": 0}
+  ]
+}

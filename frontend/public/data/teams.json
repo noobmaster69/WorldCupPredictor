@@ -1,0 +1,1225 @@
+[
+  {
+    "id": "ARG",
+    "name": "Argentina",
+    "confederation": "CONMEBOL",
+    "fifa_rank": 1,
+    "elo": 2060,
+    "attack": 2.1,
+    "defense": 0.82,
+    "host_boost": 0,
+    "group": "J",
+    "squad_attack": 1.03,
+    "squad_defense": 1.019,
+    "key_players": [
+      {
+        "name": "Lionel Messi",
+        "position": "FW",
+        "rating": 91,
+        "goals_per_90": 0.55,
+        "assists_per_90": 0.42
+      },
+      {
+        "name": "Emiliano Mart\u00ednez",
+        "position": "GK",
+        "rating": 88,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      },
+      {
+        "name": "Juli\u00e1n \u00c1lvarez",
+        "position": "FW",
+        "rating": 86,
+        "goals_per_90": 0.52,
+        "assists_per_90": 0.22
+      },
+      {
+        "name": "Enzo Fern\u00e1ndez",
+        "position": "MF",
+        "rating": 84,
+        "goals_per_90": 0.12,
+        "assists_per_90": 0.18
+      }
+    ]
+  },
+  {
+    "id": "ESP",
+    "name": "Spain",
+    "confederation": "UEFA",
+    "fifa_rank": 2,
+    "elo": 2045,
+    "attack": 2.15,
+    "defense": 0.78,
+    "host_boost": 0,
+    "group": "H",
+    "squad_attack": 0.983,
+    "squad_defense": 1.002,
+    "key_players": [
+      {
+        "name": "Rodri",
+        "position": "MF",
+        "rating": 91,
+        "goals_per_90": 0.1,
+        "assists_per_90": 0.15
+      },
+      {
+        "name": "Lamine Yamal",
+        "position": "FW",
+        "rating": 90,
+        "goals_per_90": 0.35,
+        "assists_per_90": 0.45
+      },
+      {
+        "name": "Pedri",
+        "position": "MF",
+        "rating": 88,
+        "goals_per_90": 0.15,
+        "assists_per_90": 0.28
+      },
+      {
+        "name": "Nico Williams",
+        "position": "FW",
+        "rating": 86,
+        "goals_per_90": 0.32,
+        "assists_per_90": 0.28
+      },
+      {
+        "name": "Unai Sim\u00f3n",
+        "position": "GK",
+        "rating": 85,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      }
+    ]
+  },
+  {
+    "id": "FRA",
+    "name": "France",
+    "confederation": "UEFA",
+    "fifa_rank": 3,
+    "elo": 2025,
+    "attack": 2.2,
+    "defense": 0.8,
+    "host_boost": 0,
+    "group": "I",
+    "squad_attack": 1.028,
+    "squad_defense": 1.013,
+    "key_players": [
+      {
+        "name": "Kylian Mbapp\u00e9",
+        "position": "FW",
+        "rating": 92,
+        "goals_per_90": 0.72,
+        "assists_per_90": 0.28
+      },
+      {
+        "name": "Ousmane Demb\u00e9l\u00e9",
+        "position": "FW",
+        "rating": 88,
+        "goals_per_90": 0.38,
+        "assists_per_90": 0.35
+      },
+      {
+        "name": "Mike Maignan",
+        "position": "GK",
+        "rating": 87,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      },
+      {
+        "name": "Aur\u00e9lien Tchouam\u00e9ni",
+        "position": "MF",
+        "rating": 85,
+        "goals_per_90": 0.08,
+        "assists_per_90": 0.1
+      }
+    ]
+  },
+  {
+    "id": "ENG",
+    "name": "England",
+    "confederation": "UEFA",
+    "fifa_rank": 4,
+    "elo": 1995,
+    "attack": 2.05,
+    "defense": 0.85,
+    "host_boost": 0,
+    "group": "L",
+    "squad_attack": 1.05,
+    "squad_defense": 0.997,
+    "key_players": [
+      {
+        "name": "Harry Kane",
+        "position": "FW",
+        "rating": 90,
+        "goals_per_90": 0.65,
+        "assists_per_90": 0.25
+      },
+      {
+        "name": "Jude Bellingham",
+        "position": "MF",
+        "rating": 90,
+        "goals_per_90": 0.35,
+        "assists_per_90": 0.28
+      },
+      {
+        "name": "Bukayo Saka",
+        "position": "FW",
+        "rating": 88,
+        "goals_per_90": 0.4,
+        "assists_per_90": 0.32
+      },
+      {
+        "name": "Phil Foden",
+        "position": "MF",
+        "rating": 88,
+        "goals_per_90": 0.35,
+        "assists_per_90": 0.3
+      },
+      {
+        "name": "Jordan Pickford",
+        "position": "GK",
+        "rating": 84,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      }
+    ]
+  },
+  {
+    "id": "BRA",
+    "name": "Brazil",
+    "confederation": "CONMEBOL",
+    "fifa_rank": 5,
+    "elo": 1985,
+    "attack": 2.05,
+    "defense": 0.85,
+    "host_boost": 0,
+    "group": "C",
+    "squad_attack": 1.016,
+    "squad_defense": 1.024,
+    "key_players": [
+      {
+        "name": "Vin\u00edcius J\u00fanior",
+        "position": "FW",
+        "rating": 90,
+        "goals_per_90": 0.48,
+        "assists_per_90": 0.35
+      },
+      {
+        "name": "Alisson",
+        "position": "GK",
+        "rating": 89,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      },
+      {
+        "name": "Rodrygo",
+        "position": "FW",
+        "rating": 86,
+        "goals_per_90": 0.4,
+        "assists_per_90": 0.25
+      },
+      {
+        "name": "Raphinha",
+        "position": "FW",
+        "rating": 86,
+        "goals_per_90": 0.42,
+        "assists_per_90": 0.3
+      },
+      {
+        "name": "Bruno Guimar\u00e3es",
+        "position": "MF",
+        "rating": 85,
+        "goals_per_90": 0.12,
+        "assists_per_90": 0.2
+      }
+    ]
+  },
+  {
+    "id": "POR",
+    "name": "Portugal",
+    "confederation": "UEFA",
+    "fifa_rank": 6,
+    "elo": 1935,
+    "attack": 1.95,
+    "defense": 0.88,
+    "host_boost": 0,
+    "group": "K",
+    "squad_attack": 0.998,
+    "squad_defense": 0.997,
+    "key_players": [
+      {
+        "name": "Bruno Fernandes",
+        "position": "MF",
+        "rating": 88,
+        "goals_per_90": 0.3,
+        "assists_per_90": 0.4
+      },
+      {
+        "name": "Cristiano Ronaldo",
+        "position": "FW",
+        "rating": 86,
+        "goals_per_90": 0.55,
+        "assists_per_90": 0.15
+      },
+      {
+        "name": "Vitinha",
+        "position": "MF",
+        "rating": 85,
+        "goals_per_90": 0.1,
+        "assists_per_90": 0.18
+      },
+      {
+        "name": "Diogo Costa",
+        "position": "GK",
+        "rating": 84,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      }
+    ]
+  },
+  {
+    "id": "NED",
+    "name": "Netherlands",
+    "confederation": "UEFA",
+    "fifa_rank": 7,
+    "elo": 1925,
+    "attack": 1.95,
+    "defense": 0.88,
+    "host_boost": 0,
+    "group": "F",
+    "squad_attack": 1.001,
+    "squad_defense": 1.024,
+    "key_players": [
+      {
+        "name": "Virgil van Dijk",
+        "position": "DF",
+        "rating": 89,
+        "goals_per_90": 0.08,
+        "assists_per_90": 0.05
+      },
+      {
+        "name": "Cody Gakpo",
+        "position": "FW",
+        "rating": 85,
+        "goals_per_90": 0.4,
+        "assists_per_90": 0.25
+      },
+      {
+        "name": "Xavi Simons",
+        "position": "MF",
+        "rating": 84,
+        "goals_per_90": 0.25,
+        "assists_per_90": 0.3
+      }
+    ]
+  },
+  {
+    "id": "GER",
+    "name": "Germany",
+    "confederation": "UEFA",
+    "fifa_rank": 10,
+    "elo": 1905,
+    "attack": 1.9,
+    "defense": 0.92,
+    "host_boost": 0,
+    "group": "E",
+    "squad_attack": 1.017,
+    "squad_defense": 1.002,
+    "key_players": [
+      {
+        "name": "Florian Wirtz",
+        "position": "MF",
+        "rating": 89,
+        "goals_per_90": 0.32,
+        "assists_per_90": 0.38
+      },
+      {
+        "name": "Jamal Musiala",
+        "position": "MF",
+        "rating": 88,
+        "goals_per_90": 0.35,
+        "assists_per_90": 0.3
+      },
+      {
+        "name": "Manuel Neuer",
+        "position": "GK",
+        "rating": 85,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      },
+      {
+        "name": "Kai Havertz",
+        "position": "FW",
+        "rating": 84,
+        "goals_per_90": 0.38,
+        "assists_per_90": 0.2
+      }
+    ]
+  },
+  {
+    "id": "BEL",
+    "name": "Belgium",
+    "confederation": "UEFA",
+    "fifa_rank": 6,
+    "elo": 1885,
+    "attack": 1.85,
+    "defense": 0.95,
+    "host_boost": 0,
+    "group": "G",
+    "squad_attack": 1.013,
+    "squad_defense": 1.002,
+    "key_players": [
+      {
+        "name": "Kevin De Bruyne",
+        "position": "MF",
+        "rating": 88,
+        "goals_per_90": 0.25,
+        "assists_per_90": 0.5
+      },
+      {
+        "name": "Romelu Lukaku",
+        "position": "FW",
+        "rating": 84,
+        "goals_per_90": 0.5,
+        "assists_per_90": 0.15
+      },
+      {
+        "name": "J\u00e9r\u00e9my Doku",
+        "position": "FW",
+        "rating": 83,
+        "goals_per_90": 0.28,
+        "assists_per_90": 0.3
+      }
+    ]
+  },
+  {
+    "id": "MAR",
+    "name": "Morocco",
+    "confederation": "CAF",
+    "fifa_rank": 8,
+    "elo": 1855,
+    "attack": 1.55,
+    "defense": 0.9,
+    "host_boost": 0,
+    "group": "C",
+    "squad_attack": 0.998,
+    "squad_defense": 1.005,
+    "key_players": [
+      {
+        "name": "Achraf Hakimi",
+        "position": "DF",
+        "rating": 86,
+        "goals_per_90": 0.15,
+        "assists_per_90": 0.25
+      },
+      {
+        "name": "Yassine Bounou",
+        "position": "GK",
+        "rating": 85,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      },
+      {
+        "name": "Youssef En-Nesyri",
+        "position": "FW",
+        "rating": 82,
+        "goals_per_90": 0.42,
+        "assists_per_90": 0.1
+      }
+    ]
+  },
+  {
+    "id": "USA",
+    "name": "United States",
+    "confederation": "CONCACAF",
+    "fifa_rank": 11,
+    "elo": 1835,
+    "attack": 1.6,
+    "defense": 1.0,
+    "host_boost": 0.1,
+    "group": "D",
+    "squad_attack": 0.932,
+    "squad_defense": 0.963,
+    "key_players": [
+      {
+        "name": "Christian Pulisic",
+        "position": "FW",
+        "rating": 84,
+        "goals_per_90": 0.35,
+        "assists_per_90": 0.28
+      },
+      {
+        "name": "Tyler Adams",
+        "position": "MF",
+        "rating": 81,
+        "goals_per_90": 0.05,
+        "assists_per_90": 0.1
+      },
+      {
+        "name": "Weston McKennie",
+        "position": "MF",
+        "rating": 80,
+        "goals_per_90": 0.15,
+        "assists_per_90": 0.18
+      },
+      {
+        "name": "Matt Turner",
+        "position": "GK",
+        "rating": 78,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      }
+    ]
+  },
+  {
+    "id": "URU",
+    "name": "Uruguay",
+    "confederation": "CONMEBOL",
+    "fifa_rank": 14,
+    "elo": 1825,
+    "attack": 1.5,
+    "defense": 0.95,
+    "host_boost": 0,
+    "group": "H",
+    "squad_attack": 0.99,
+    "squad_defense": 1.005,
+    "key_players": [
+      {
+        "name": "Federico Valverde",
+        "position": "MF",
+        "rating": 88,
+        "goals_per_90": 0.18,
+        "assists_per_90": 0.22
+      },
+      {
+        "name": "Darwin N\u00fa\u00f1ez",
+        "position": "FW",
+        "rating": 83,
+        "goals_per_90": 0.45,
+        "assists_per_90": 0.15
+      }
+    ]
+  },
+  {
+    "id": "COL",
+    "name": "Colombia",
+    "confederation": "CONMEBOL",
+    "fifa_rank": 12,
+    "elo": 1815,
+    "attack": 1.55,
+    "defense": 0.98,
+    "host_boost": 0,
+    "group": "K",
+    "squad_attack": 0.996,
+    "squad_defense": 0.997,
+    "key_players": [
+      {
+        "name": "Luis D\u00edaz",
+        "position": "FW",
+        "rating": 86,
+        "goals_per_90": 0.4,
+        "assists_per_90": 0.28
+      },
+      {
+        "name": "James Rodr\u00edguez",
+        "position": "MF",
+        "rating": 82,
+        "goals_per_90": 0.2,
+        "assists_per_90": 0.35
+      }
+    ]
+  },
+  {
+    "id": "MEX",
+    "name": "Mexico",
+    "confederation": "CONCACAF",
+    "fifa_rank": 16,
+    "elo": 1810,
+    "attack": 1.55,
+    "defense": 1.05,
+    "host_boost": 0.08,
+    "group": "A",
+    "squad_attack": 0.932,
+    "squad_defense": 0.974,
+    "key_players": [
+      {
+        "name": "Edson \u00c1lvarez",
+        "position": "MF",
+        "rating": 82,
+        "goals_per_90": 0.08,
+        "assists_per_90": 0.1
+      },
+      {
+        "name": "Hirving Lozano",
+        "position": "FW",
+        "rating": 81,
+        "goals_per_90": 0.32,
+        "assists_per_90": 0.2
+      },
+      {
+        "name": "Guillermo Ochoa",
+        "position": "GK",
+        "rating": 80,
+        "goals_per_90": 0,
+        "assists_per_90": 0
+      }
+    ]
+  },
+  {
+    "id": "CRO",
+    "name": "Croatia",
+    "confederation": "UEFA",
+    "fifa_rank": 13,
+    "elo": 1805,
+    "attack": 1.45,
+    "defense": 0.95,
+    "host_boost": 0,
+    "group": "L",
+    "squad_attack": 0.968,
+    "squad_defense": 0.994,
+    "key_players": [
+      {
+        "name": "Luka Modri\u0107",
+        "position": "MF",
+        "rating": 85,
+        "goals_per_90": 0.1,
+        "assists_per_90": 0.3
+      },
+      {
+        "name": "Andrej Kramari\u0107",
+        "position": "FW",
+        "rating": 82,
+        "goals_per_90": 0.4,
+        "assists_per_90": 0.2
+      }
+    ]
+  },
+  {
+    "id": "SUI",
+    "name": "Switzerland",
+    "confederation": "UEFA",
+    "fifa_rank": 18,
+    "elo": 1785,
+    "attack": 1.45,
+    "defense": 1.0,
+    "host_boost": 0,
+    "group": "B",
+    "squad_attack": 0.949,
+    "squad_defense": 0.986,
+    "key_players": [
+      {
+        "name": "Granit Xhaka",
+        "position": "MF",
+        "rating": 84,
+        "goals_per_90": 0.12,
+        "assists_per_90": 0.18
+      },
+      {
+        "name": "Breel Embolo",
+        "position": "FW",
+        "rating": 80,
+        "goals_per_90": 0.35,
+        "assists_per_90": 0.15
+      }
+    ]
+  },
+  {
+    "id": "SEN",
+    "name": "Senegal",
+    "confederation": "CAF",
+    "fifa_rank": 17,
+    "elo": 1780,
+    "attack": 1.5,
+    "defense": 1.0,
+    "host_boost": 0,
+    "group": "I",
+    "squad_attack": 0.997,
+    "squad_defense": 0.988,
+    "key_players": [
+      {
+        "name": "Sadio Man\u00e9",
+        "position": "FW",
+        "rating": 84,
+        "goals_per_90": 0.4,
+        "assists_per_90": 0.22
+      },
+      {
+        "name": "Isma\u00efla Sarr",
+        "position": "FW",
+        "rating": 81,
+        "goals_per_90": 0.32,
+        "assists_per_90": 0.2
+      }
+    ]
+  },
+  {
+    "id": "JPN",
+    "name": "Japan",
+    "confederation": "AFC",
+    "fifa_rank": 19,
+    "elo": 1770,
+    "attack": 1.45,
+    "defense": 1.0,
+    "host_boost": 0,
+    "group": "F",
+    "squad_attack": 0.991,
+    "squad_defense": 0.994,
+    "key_players": [
+      {
+        "name": "Kaoru Mitoma",
+        "position": "FW",
+        "rating": 84,
+        "goals_per_90": 0.3,
+        "assists_per_90": 0.25
+      },
+      {
+        "name": "Takefusa Kubo",
+        "position": "FW",
+        "rating": 83,
+        "goals_per_90": 0.32,
+        "assists_per_90": 0.28
+      }
+    ]
+  },
+  {
+    "id": "NOR",
+    "name": "Norway",
+    "confederation": "UEFA",
+    "fifa_rank": 32,
+    "elo": 1760,
+    "attack": 1.7,
+    "defense": 1.08,
+    "host_boost": 0,
+    "group": "I",
+    "squad_attack": 1.04,
+    "squad_defense": 1.008,
+    "key_players": [
+      {
+        "name": "Erling Haaland",
+        "position": "FW",
+        "rating": 91,
+        "goals_per_90": 0.85,
+        "assists_per_90": 0.12
+      },
+      {
+        "name": "Martin \u00d8degaard",
+        "position": "MF",
+        "rating": 87,
+        "goals_per_90": 0.22,
+        "assists_per_90": 0.4
+      },
+      {
+        "name": "Antonio Nusa",
+        "position": "FW",
+        "rating": 80,
+        "goals_per_90": 0.28,
+        "assists_per_90": 0.22
+      }
+    ]
+  },
+  {
+    "id": "ECU",
+    "name": "Ecuador",
+    "confederation": "CONMEBOL",
+    "fifa_rank": 23,
+    "elo": 1755,
+    "attack": 1.35,
+    "defense": 1.05,
+    "host_boost": 0,
+    "group": "E",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "AUT",
+    "name": "Austria",
+    "confederation": "UEFA",
+    "fifa_rank": 25,
+    "elo": 1745,
+    "attack": 1.4,
+    "defense": 1.05,
+    "host_boost": 0,
+    "group": "J",
+    "squad_attack": 0.934,
+    "squad_defense": 0.997,
+    "key_players": [
+      {
+        "name": "David Alaba",
+        "position": "DF",
+        "rating": 84,
+        "goals_per_90": 0.08,
+        "assists_per_90": 0.12
+      },
+      {
+        "name": "Marcel Sabitzer",
+        "position": "MF",
+        "rating": 82,
+        "goals_per_90": 0.18,
+        "assists_per_90": 0.2
+      }
+    ]
+  },
+  {
+    "id": "TUR",
+    "name": "T\u00fcrkiye",
+    "confederation": "UEFA",
+    "fifa_rank": 26,
+    "elo": 1740,
+    "attack": 1.4,
+    "defense": 1.1,
+    "host_boost": 0,
+    "group": "D",
+    "squad_attack": 0.977,
+    "squad_defense": 0.999,
+    "key_players": [
+      {
+        "name": "Hakan \u00c7alhano\u011flu",
+        "position": "MF",
+        "rating": 85,
+        "goals_per_90": 0.2,
+        "assists_per_90": 0.28
+      },
+      {
+        "name": "Arda G\u00fcler",
+        "position": "MF",
+        "rating": 84,
+        "goals_per_90": 0.28,
+        "assists_per_90": 0.32
+      }
+    ]
+  },
+  {
+    "id": "IRN",
+    "name": "IR Iran",
+    "confederation": "AFC",
+    "fifa_rank": 20,
+    "elo": 1735,
+    "attack": 1.25,
+    "defense": 1.05,
+    "host_boost": 0,
+    "group": "G",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "KOR",
+    "name": "Korea Republic",
+    "confederation": "AFC",
+    "fifa_rank": 22,
+    "elo": 1725,
+    "attack": 1.35,
+    "defense": 1.15,
+    "host_boost": 0,
+    "group": "A",
+    "squad_attack": 0.998,
+    "squad_defense": 0.997,
+    "key_players": [
+      {
+        "name": "Heung-min Son",
+        "position": "FW",
+        "rating": 86,
+        "goals_per_90": 0.45,
+        "assists_per_90": 0.25
+      },
+      {
+        "name": "Lee Kang-in",
+        "position": "MF",
+        "rating": 82,
+        "goals_per_90": 0.2,
+        "assists_per_90": 0.3
+      }
+    ]
+  },
+  {
+    "id": "AUS",
+    "name": "Australia",
+    "confederation": "AFC",
+    "fifa_rank": 24,
+    "elo": 1715,
+    "attack": 1.3,
+    "defense": 1.12,
+    "host_boost": 0,
+    "group": "D",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "PAR",
+    "name": "Paraguay",
+    "confederation": "CONMEBOL",
+    "fifa_rank": 35,
+    "elo": 1710,
+    "attack": 1.25,
+    "defense": 1.1,
+    "host_boost": 0,
+    "group": "D",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "CAN",
+    "name": "Canada",
+    "confederation": "CONCACAF",
+    "fifa_rank": 29,
+    "elo": 1705,
+    "attack": 1.3,
+    "defense": 1.18,
+    "host_boost": 0.08,
+    "group": "B",
+    "squad_attack": 1.035,
+    "squad_defense": 1.008,
+    "key_players": [
+      {
+        "name": "Alphonso Davies",
+        "position": "DF",
+        "rating": 86,
+        "goals_per_90": 0.12,
+        "assists_per_90": 0.22
+      },
+      {
+        "name": "Jonathan David",
+        "position": "FW",
+        "rating": 84,
+        "goals_per_90": 0.48,
+        "assists_per_90": 0.18
+      }
+    ]
+  },
+  {
+    "id": "ALG",
+    "name": "Algeria",
+    "confederation": "CAF",
+    "fifa_rank": 34,
+    "elo": 1700,
+    "attack": 1.3,
+    "defense": 1.12,
+    "host_boost": 0,
+    "group": "J",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "SCO",
+    "name": "Scotland",
+    "confederation": "UEFA",
+    "fifa_rank": 38,
+    "elo": 1695,
+    "attack": 1.25,
+    "defense": 1.15,
+    "host_boost": 0,
+    "group": "C",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "SWE",
+    "name": "Sweden",
+    "confederation": "UEFA",
+    "fifa_rank": 42,
+    "elo": 1690,
+    "attack": 1.3,
+    "defense": 1.12,
+    "host_boost": 0,
+    "group": "F",
+    "squad_attack": 1.018,
+    "squad_defense": 1.002,
+    "key_players": [
+      {
+        "name": "Alexander Isak",
+        "position": "FW",
+        "rating": 87,
+        "goals_per_90": 0.55,
+        "assists_per_90": 0.18
+      },
+      {
+        "name": "Dejan Kulusevski",
+        "position": "FW",
+        "rating": 83,
+        "goals_per_90": 0.25,
+        "assists_per_90": 0.28
+      }
+    ]
+  },
+  {
+    "id": "CZE",
+    "name": "Czechia",
+    "confederation": "UEFA",
+    "fifa_rank": 43,
+    "elo": 1685,
+    "attack": 1.25,
+    "defense": 1.2,
+    "host_boost": 0,
+    "group": "A",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "EGY",
+    "name": "Egypt",
+    "confederation": "CAF",
+    "fifa_rank": 33,
+    "elo": 1680,
+    "attack": 1.25,
+    "defense": 1.1,
+    "host_boost": 0,
+    "group": "G",
+    "squad_attack": 1.104,
+    "squad_defense": 1.024,
+    "key_players": [
+      {
+        "name": "Mohamed Salah",
+        "position": "FW",
+        "rating": 89,
+        "goals_per_90": 0.6,
+        "assists_per_90": 0.3
+      }
+    ]
+  },
+  {
+    "id": "CIV",
+    "name": "C\u00f4te d'Ivoire",
+    "confederation": "CAF",
+    "fifa_rank": 39,
+    "elo": 1675,
+    "attack": 1.3,
+    "defense": 1.18,
+    "host_boost": 0,
+    "group": "E",
+    "squad_attack": 0.943,
+    "squad_defense": 0.977,
+    "key_players": [
+      {
+        "name": "S\u00e9bastien Haller",
+        "position": "FW",
+        "rating": 81,
+        "goals_per_90": 0.4,
+        "assists_per_90": 0.12
+      },
+      {
+        "name": "Franck Kessi\u00e9",
+        "position": "MF",
+        "rating": 80,
+        "goals_per_90": 0.12,
+        "assists_per_90": 0.1
+      }
+    ]
+  },
+  {
+    "id": "PAN",
+    "name": "Panama",
+    "confederation": "CONCACAF",
+    "fifa_rank": 33,
+    "elo": 1645,
+    "attack": 1.1,
+    "defense": 1.22,
+    "host_boost": 0,
+    "group": "L",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "TUN",
+    "name": "Tunisia",
+    "confederation": "CAF",
+    "fifa_rank": 47,
+    "elo": 1635,
+    "attack": 1.1,
+    "defense": 1.15,
+    "host_boost": 0,
+    "group": "F",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "confederation": "UEFA",
+    "fifa_rank": 71,
+    "elo": 1620,
+    "attack": 1.2,
+    "defense": 1.28,
+    "host_boost": 0,
+    "group": "B",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "KSA",
+    "name": "Saudi Arabia",
+    "confederation": "AFC",
+    "fifa_rank": 54,
+    "elo": 1615,
+    "attack": 1.15,
+    "defense": 1.28,
+    "host_boost": 0,
+    "group": "H",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "GHA",
+    "name": "Ghana",
+    "confederation": "CAF",
+    "fifa_rank": 72,
+    "elo": 1610,
+    "attack": 1.2,
+    "defense": 1.25,
+    "host_boost": 0,
+    "group": "L",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "QAT",
+    "name": "Qatar",
+    "confederation": "AFC",
+    "fifa_rank": 56,
+    "elo": 1605,
+    "attack": 1.1,
+    "defense": 1.3,
+    "host_boost": 0,
+    "group": "B",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "UZB",
+    "name": "Uzbekistan",
+    "confederation": "AFC",
+    "fifa_rank": 55,
+    "elo": 1600,
+    "attack": 1.1,
+    "defense": 1.28,
+    "host_boost": 0,
+    "group": "K",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "IRQ",
+    "name": "Iraq",
+    "confederation": "AFC",
+    "fifa_rank": 58,
+    "elo": 1590,
+    "attack": 1.05,
+    "defense": 1.32,
+    "host_boost": 0,
+    "group": "I",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "COD",
+    "name": "DR Congo",
+    "confederation": "CAF",
+    "fifa_rank": 61,
+    "elo": 1585,
+    "attack": 1.15,
+    "defense": 1.3,
+    "host_boost": 0,
+    "group": "K",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "RSA",
+    "name": "South Africa",
+    "confederation": "CAF",
+    "fifa_rank": 60,
+    "elo": 1580,
+    "attack": 1.05,
+    "defense": 1.35,
+    "host_boost": 0,
+    "group": "A",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "JOR",
+    "name": "Jordan",
+    "confederation": "AFC",
+    "fifa_rank": 65,
+    "elo": 1575,
+    "attack": 1.0,
+    "defense": 1.35,
+    "host_boost": 0,
+    "group": "J",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "CPV",
+    "name": "Cape Verde",
+    "confederation": "CAF",
+    "fifa_rank": 68,
+    "elo": 1565,
+    "attack": 1.05,
+    "defense": 1.3,
+    "host_boost": 0,
+    "group": "H",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "NZL",
+    "name": "New Zealand",
+    "confederation": "OFC",
+    "fifa_rank": 88,
+    "elo": 1495,
+    "attack": 0.95,
+    "defense": 1.45,
+    "host_boost": 0,
+    "group": "G",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "HAI",
+    "name": "Haiti",
+    "confederation": "CONCACAF",
+    "fifa_rank": 83,
+    "elo": 1485,
+    "attack": 0.9,
+    "defense": 1.5,
+    "host_boost": 0,
+    "group": "C",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  },
+  {
+    "id": "CUW",
+    "name": "Cura\u00e7ao",
+    "confederation": "CONCACAF",
+    "fifa_rank": 90,
+    "elo": 1455,
+    "attack": 0.85,
+    "defense": 1.55,
+    "host_boost": 0,
+    "group": "E",
+    "squad_attack": 1.0,
+    "squad_defense": 1.0,
+    "key_players": []
+  }
+]

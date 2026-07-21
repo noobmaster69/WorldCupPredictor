@@ -1,0 +1,111 @@
+{
+  "players": [
+    {"name": "Lionel Messi", "team": "ARG", "position": "FW", "rating": 91, "goals_per_90": 0.55, "assists_per_90": 0.42, "xg_per_90": 0.48},
+    {"name": "Julián Álvarez", "team": "ARG", "position": "FW", "rating": 86, "goals_per_90": 0.52, "assists_per_90": 0.22, "xg_per_90": 0.50},
+    {"name": "Enzo Fernández", "team": "ARG", "position": "MF", "rating": 84, "goals_per_90": 0.12, "assists_per_90": 0.18, "xg_per_90": 0.10},
+    {"name": "Emiliano Martínez", "team": "ARG", "position": "GK", "rating": 88, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Kylian Mbappé", "team": "FRA", "position": "FW", "rating": 92, "goals_per_90": 0.72, "assists_per_90": 0.28, "xg_per_90": 0.68},
+    {"name": "Ousmane Dembélé", "team": "FRA", "position": "FW", "rating": 88, "goals_per_90": 0.38, "assists_per_90": 0.35, "xg_per_90": 0.32},
+    {"name": "Aurélien Tchouaméni", "team": "FRA", "position": "MF", "rating": 85, "goals_per_90": 0.08, "assists_per_90": 0.10, "xg_per_90": 0.06},
+    {"name": "Mike Maignan", "team": "FRA", "position": "GK", "rating": 87, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Lamine Yamal", "team": "ESP", "position": "FW", "rating": 90, "goals_per_90": 0.35, "assists_per_90": 0.45, "xg_per_90": 0.30},
+    {"name": "Pedri", "team": "ESP", "position": "MF", "rating": 88, "goals_per_90": 0.15, "assists_per_90": 0.28, "xg_per_90": 0.12},
+    {"name": "Rodri", "team": "ESP", "position": "MF", "rating": 91, "goals_per_90": 0.10, "assists_per_90": 0.15, "xg_per_90": 0.08},
+    {"name": "Unai Simón", "team": "ESP", "position": "GK", "rating": 85, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Harry Kane", "team": "ENG", "position": "FW", "rating": 90, "goals_per_90": 0.65, "assists_per_90": 0.25, "xg_per_90": 0.60},
+    {"name": "Bukayo Saka", "team": "ENG", "position": "FW", "rating": 88, "goals_per_90": 0.40, "assists_per_90": 0.32, "xg_per_90": 0.35},
+    {"name": "Jude Bellingham", "team": "ENG", "position": "MF", "rating": 90, "goals_per_90": 0.35, "assists_per_90": 0.28, "xg_per_90": 0.30},
+    {"name": "Jordan Pickford", "team": "ENG", "position": "GK", "rating": 84, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Vinícius Júnior", "team": "BRA", "position": "FW", "rating": 90, "goals_per_90": 0.48, "assists_per_90": 0.35, "xg_per_90": 0.42},
+    {"name": "Rodrygo", "team": "BRA", "position": "FW", "rating": 86, "goals_per_90": 0.40, "assists_per_90": 0.25, "xg_per_90": 0.38},
+    {"name": "Bruno Guimarães", "team": "BRA", "position": "MF", "rating": 85, "goals_per_90": 0.12, "assists_per_90": 0.20, "xg_per_90": 0.10},
+    {"name": "Alisson", "team": "BRA", "position": "GK", "rating": 89, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Erling Haaland", "team": "NOR", "position": "FW", "rating": 91, "goals_per_90": 0.85, "assists_per_90": 0.12, "xg_per_90": 0.80},
+    {"name": "Martin Ødegaard", "team": "NOR", "position": "MF", "rating": 87, "goals_per_90": 0.22, "assists_per_90": 0.40, "xg_per_90": 0.18},
+    {"name": "Antonio Nusa", "team": "NOR", "position": "FW", "rating": 80, "goals_per_90": 0.28, "assists_per_90": 0.22, "xg_per_90": 0.25},
+
+    {"name": "Cristiano Ronaldo", "team": "POR", "position": "FW", "rating": 86, "goals_per_90": 0.55, "assists_per_90": 0.15, "xg_per_90": 0.50},
+    {"name": "Bruno Fernandes", "team": "POR", "position": "MF", "rating": 88, "goals_per_90": 0.30, "assists_per_90": 0.40, "xg_per_90": 0.28},
+    {"name": "Vitinha", "team": "POR", "position": "MF", "rating": 85, "goals_per_90": 0.10, "assists_per_90": 0.18, "xg_per_90": 0.08},
+    {"name": "Diogo Costa", "team": "POR", "position": "GK", "rating": 84, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Jamal Musiala", "team": "GER", "position": "MF", "rating": 88, "goals_per_90": 0.35, "assists_per_90": 0.30, "xg_per_90": 0.30},
+    {"name": "Florian Wirtz", "team": "GER", "position": "MF", "rating": 89, "goals_per_90": 0.32, "assists_per_90": 0.38, "xg_per_90": 0.28},
+    {"name": "Kai Havertz", "team": "GER", "position": "FW", "rating": 84, "goals_per_90": 0.38, "assists_per_90": 0.20, "xg_per_90": 0.35},
+    {"name": "Manuel Neuer", "team": "GER", "position": "GK", "rating": 85, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Virgil van Dijk", "team": "NED", "position": "DF", "rating": 89, "goals_per_90": 0.08, "assists_per_90": 0.05, "xg_per_90": 0.06},
+    {"name": "Cody Gakpo", "team": "NED", "position": "FW", "rating": 85, "goals_per_90": 0.40, "assists_per_90": 0.25, "xg_per_90": 0.38},
+    {"name": "Xavi Simons", "team": "NED", "position": "MF", "rating": 84, "goals_per_90": 0.25, "assists_per_90": 0.30, "xg_per_90": 0.22},
+
+    {"name": "Kevin De Bruyne", "team": "BEL", "position": "MF", "rating": 88, "goals_per_90": 0.25, "assists_per_90": 0.50, "xg_per_90": 0.20},
+    {"name": "Romelu Lukaku", "team": "BEL", "position": "FW", "rating": 84, "goals_per_90": 0.50, "assists_per_90": 0.15, "xg_per_90": 0.48},
+    {"name": "Jérémy Doku", "team": "BEL", "position": "FW", "rating": 83, "goals_per_90": 0.28, "assists_per_90": 0.30, "xg_per_90": 0.25},
+
+    {"name": "Christian Pulisic", "team": "USA", "position": "FW", "rating": 84, "goals_per_90": 0.35, "assists_per_90": 0.28, "xg_per_90": 0.30},
+    {"name": "Weston McKennie", "team": "USA", "position": "MF", "rating": 80, "goals_per_90": 0.15, "assists_per_90": 0.18, "xg_per_90": 0.12},
+    {"name": "Tyler Adams", "team": "USA", "position": "MF", "rating": 81, "goals_per_90": 0.05, "assists_per_90": 0.10, "xg_per_90": 0.04},
+    {"name": "Matt Turner", "team": "USA", "position": "GK", "rating": 78, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Hirving Lozano", "team": "MEX", "position": "FW", "rating": 81, "goals_per_90": 0.32, "assists_per_90": 0.20, "xg_per_90": 0.28},
+    {"name": "Edson Álvarez", "team": "MEX", "position": "MF", "rating": 82, "goals_per_90": 0.08, "assists_per_90": 0.10, "xg_per_90": 0.06},
+    {"name": "Guillermo Ochoa", "team": "MEX", "position": "GK", "rating": 80, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Alphonso Davies", "team": "CAN", "position": "DF", "rating": 86, "goals_per_90": 0.12, "assists_per_90": 0.22, "xg_per_90": 0.10},
+    {"name": "Jonathan David", "team": "CAN", "position": "FW", "rating": 84, "goals_per_90": 0.48, "assists_per_90": 0.18, "xg_per_90": 0.45},
+
+    {"name": "Achraf Hakimi", "team": "MAR", "position": "DF", "rating": 86, "goals_per_90": 0.15, "assists_per_90": 0.25, "xg_per_90": 0.12},
+    {"name": "Youssef En-Nesyri", "team": "MAR", "position": "FW", "rating": 82, "goals_per_90": 0.42, "assists_per_90": 0.10, "xg_per_90": 0.40},
+    {"name": "Yassine Bounou", "team": "MAR", "position": "GK", "rating": 85, "goals_per_90": 0, "assists_per_90": 0, "xg_per_90": 0},
+
+    {"name": "Federico Valverde", "team": "URU", "position": "MF", "rating": 88, "goals_per_90": 0.18, "assists_per_90": 0.22, "xg_per_90": 0.15},
+    {"name": "Darwin Núñez", "team": "URU", "position": "FW", "rating": 83, "goals_per_90": 0.45, "assists_per_90": 0.15, "xg_per_90": 0.48},
+
+    {"name": "Luis Díaz", "team": "COL", "position": "FW", "rating": 86, "goals_per_90": 0.40, "assists_per_90": 0.28, "xg_per_90": 0.35},
+    {"name": "James Rodríguez", "team": "COL", "position": "MF", "rating": 82, "goals_per_90": 0.20, "assists_per_90": 0.35, "xg_per_90": 0.18},
+
+    {"name": "Takefusa Kubo", "team": "JPN", "position": "FW", "rating": 83, "goals_per_90": 0.32, "assists_per_90": 0.28, "xg_per_90": 0.28},
+    {"name": "Kaoru Mitoma", "team": "JPN", "position": "FW", "rating": 84, "goals_per_90": 0.30, "assists_per_90": 0.25, "xg_per_90": 0.28},
+
+    {"name": "Heung-min Son", "team": "KOR", "position": "FW", "rating": 86, "goals_per_90": 0.45, "assists_per_90": 0.25, "xg_per_90": 0.40},
+    {"name": "Lee Kang-in", "team": "KOR", "position": "MF", "rating": 82, "goals_per_90": 0.20, "assists_per_90": 0.30, "xg_per_90": 0.18},
+
+    {"name": "Luka Modrić", "team": "CRO", "position": "MF", "rating": 85, "goals_per_90": 0.10, "assists_per_90": 0.30, "xg_per_90": 0.08},
+    {"name": "Andrej Kramarić", "team": "CRO", "position": "FW", "rating": 82, "goals_per_90": 0.40, "assists_per_90": 0.20, "xg_per_90": 0.35},
+
+    {"name": "Sadio Mané", "team": "SEN", "position": "FW", "rating": 84, "goals_per_90": 0.40, "assists_per_90": 0.22, "xg_per_90": 0.38},
+    {"name": "Ismaïla Sarr", "team": "SEN", "position": "FW", "rating": 81, "goals_per_90": 0.32, "assists_per_90": 0.20, "xg_per_90": 0.30},
+
+    {"name": "Mohamed Salah", "team": "EGY", "position": "FW", "rating": 89, "goals_per_90": 0.60, "assists_per_90": 0.30, "xg_per_90": 0.55},
+
+    {"name": "Granit Xhaka", "team": "SUI", "position": "MF", "rating": 84, "goals_per_90": 0.12, "assists_per_90": 0.18, "xg_per_90": 0.10},
+    {"name": "Breel Embolo", "team": "SUI", "position": "FW", "rating": 80, "goals_per_90": 0.35, "assists_per_90": 0.15, "xg_per_90": 0.35},
+
+    {"name": "Arda Güler", "team": "TUR", "position": "MF", "rating": 84, "goals_per_90": 0.28, "assists_per_90": 0.32, "xg_per_90": 0.25},
+    {"name": "Hakan Çalhanoğlu", "team": "TUR", "position": "MF", "rating": 85, "goals_per_90": 0.20, "assists_per_90": 0.28, "xg_per_90": 0.18},
+
+    {"name": "Marcel Sabitzer", "team": "AUT", "position": "MF", "rating": 82, "goals_per_90": 0.18, "assists_per_90": 0.20, "xg_per_90": 0.15},
+    {"name": "David Alaba", "team": "AUT", "position": "DF", "rating": 84, "goals_per_90": 0.08, "assists_per_90": 0.12, "xg_per_90": 0.06},
+
+    {"name": "Rasmus Højlund", "team": "DEN", "position": "FW", "rating": 81, "goals_per_90": 0.40, "assists_per_90": 0.12, "xg_per_90": 0.38},
+
+    {"name": "Khvicha Kvaratskhelia", "team": "GEO", "position": "FW", "rating": 86, "goals_per_90": 0.35, "assists_per_90": 0.30, "xg_per_90": 0.30},
+
+    {"name": "Victor Osimhen", "team": "NGA", "position": "FW", "rating": 87, "goals_per_90": 0.55, "assists_per_90": 0.12, "xg_per_90": 0.52},
+
+    {"name": "Alexander Isak", "team": "SWE", "position": "FW", "rating": 87, "goals_per_90": 0.55, "assists_per_90": 0.18, "xg_per_90": 0.50},
+    {"name": "Dejan Kulusevski", "team": "SWE", "position": "FW", "rating": 83, "goals_per_90": 0.25, "assists_per_90": 0.28, "xg_per_90": 0.22},
+
+    {"name": "Sébastien Haller", "team": "CIV", "position": "FW", "rating": 81, "goals_per_90": 0.40, "assists_per_90": 0.12, "xg_per_90": 0.38},
+    {"name": "Franck Kessié", "team": "CIV", "position": "MF", "rating": 80, "goals_per_90": 0.12, "assists_per_90": 0.10, "xg_per_90": 0.10},
+
+    {"name": "Raphinha", "team": "BRA", "position": "FW", "rating": 86, "goals_per_90": 0.42, "assists_per_90": 0.30, "xg_per_90": 0.38},
+    {"name": "Phil Foden", "team": "ENG", "position": "MF", "rating": 88, "goals_per_90": 0.35, "assists_per_90": 0.30, "xg_per_90": 0.32},
+    {"name": "Nico Williams", "team": "ESP", "position": "FW", "rating": 86, "goals_per_90": 0.32, "assists_per_90": 0.28, "xg_per_90": 0.28}
+  ]
+}

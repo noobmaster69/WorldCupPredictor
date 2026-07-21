@@ -1,0 +1,152 @@
+.match-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.75rem;
+}
+
+.match-controls select,
+.match-controls button {
+  background: rgba(7, 24, 15, 0.9);
+  color: var(--fog);
+  border: 1px solid var(--line);
+  padding: 0.7rem 0.9rem;
+}
+
+.match-controls button {
+  background: var(--gold);
+  color: #1a1405;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.match-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.vs {
+  font-family: var(--font-display);
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+.match-result {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.matchup {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.matchup strong {
+  display: block;
+  font-size: 1.15rem;
+  color: #f4fff8;
+  margin: 0.2rem 0;
+}
+
+.matchup em {
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.away-side {
+  text-align: right;
+}
+
+.side-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--neon);
+}
+
+.score-probs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.prob {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.prob strong {
+  grid-column: 2;
+  font-variant-numeric: tabular-nums;
+}
+
+.prob-track {
+  grid-column: 1 / -1;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  margin-top: 0.2rem;
+}
+
+.prob-track > div {
+  height: 100%;
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.prob.neon .prob-track > div {
+  background: var(--neon);
+}
+
+.prob.gold .prob-track > div {
+  background: var(--gold);
+}
+
+.scorelines h3 {
+  margin: 0 0 0.75rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.scorelines ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.scorelines li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid rgba(61, 255, 154, 0.1);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 800px) {
+  .match-result {
+    grid-template-columns: 1fr;
+  }
+
+  .matchup {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .away-side {
+    text-align: center;
+  }
+}

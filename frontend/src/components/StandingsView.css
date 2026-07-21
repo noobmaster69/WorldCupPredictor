@@ -1,0 +1,52 @@
+.standings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.standings-grid article {
+  border-top: 1px solid var(--line);
+  padding-top: 0.75rem;
+}
+
+.standings-grid h3 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--gold);
+}
+
+.standings-grid table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.standings-grid th {
+  text-align: left;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+  padding: 0.25rem 0.2rem;
+}
+
+.standings-grid td {
+  padding: 0.28rem 0.2rem;
+  color: var(--fog);
+  font-variant-numeric: tabular-nums;
+}
+
+.standings-grid tr.qualify td {
+  color: #f4fff8;
+}
+
+.standings-grid tr.qualify td:last-child {
+  color: var(--neon);
+  font-weight: 700;
+}
+
+.standings-grid tr.maybe td:last-child {
+  color: var(--gold);
+}
