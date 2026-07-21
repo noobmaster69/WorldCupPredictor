@@ -1,0 +1,631 @@
+{
+  "n_sims": 4000,
+  "model": {
+    "name": "Live FIFA + Monte Carlo",
+    "description": "Predictions conditioned on official FIFA results (104 matches locked). Remaining knockout ties simulated with Poisson \u00d7 Elo \u00d7 squad stats."
+  },
+  "live": {
+    "conditioned_on_fifa": true,
+    "fetched_at": "2026-07-21T23:03:27.422338+00:00",
+    "finished_matches": 104,
+    "remaining_matches": 0,
+    "remaining": []
+  },
+  "champion": [
+    {
+      "id": "ESP",
+      "name": "Spain",
+      "probability": 1.0,
+      "pct": 100.0
+    }
+  ],
+  "finalist": [
+    {
+      "id": "ESP",
+      "name": "Spain",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ARG",
+      "name": "Argentina",
+      "probability": 1.0,
+      "pct": 100.0
+    }
+  ],
+  "semifinal": [
+    {
+      "id": "FRA",
+      "name": "France",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ESP",
+      "name": "Spain",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ENG",
+      "name": "England",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ARG",
+      "name": "Argentina",
+      "probability": 1.0,
+      "pct": 100.0
+    }
+  ],
+  "quarterfinal": [
+    {
+      "id": "FRA",
+      "name": "France",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "MAR",
+      "name": "Morocco",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "NOR",
+      "name": "Norway",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ENG",
+      "name": "England",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ESP",
+      "name": "Spain",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BEL",
+      "name": "Belgium",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ARG",
+      "name": "Argentina",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "SUI",
+      "name": "Switzerland",
+      "probability": 1.0,
+      "pct": 100.0
+    }
+  ],
+  "round_of_16": [
+    {
+      "id": "CAN",
+      "name": "Canada",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "PAR",
+      "name": "Paraguay",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "MAR",
+      "name": "Morocco",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BRA",
+      "name": "Brazil",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "FRA",
+      "name": "France",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "NOR",
+      "name": "Norway",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "MEX",
+      "name": "Mexico",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ENG",
+      "name": "England",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "USA",
+      "name": "United States",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BEL",
+      "name": "Belgium",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "POR",
+      "name": "Portugal",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ESP",
+      "name": "Spain",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "SUI",
+      "name": "Switzerland",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ARG",
+      "name": "Argentina",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "COL",
+      "name": "Colombia",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "EGY",
+      "name": "Egypt",
+      "probability": 1.0,
+      "pct": 100.0
+    }
+  ],
+  "round_of_32": [
+    {
+      "id": "RSA",
+      "name": "South Africa",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "CAN",
+      "name": "Canada",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "GER",
+      "name": "Germany",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "PAR",
+      "name": "Paraguay",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "NED",
+      "name": "Netherlands",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "MAR",
+      "name": "Morocco",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BRA",
+      "name": "Brazil",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "JPN",
+      "name": "Japan",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "FRA",
+      "name": "France",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "SWE",
+      "name": "Sweden",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "CIV",
+      "name": "C\u00f4te d'Ivoire",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "NOR",
+      "name": "Norway",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "MEX",
+      "name": "Mexico",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ECU",
+      "name": "Ecuador",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ENG",
+      "name": "England",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "COD",
+      "name": "DR Congo",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "USA",
+      "name": "United States",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BEL",
+      "name": "Belgium",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "SEN",
+      "name": "Senegal",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "POR",
+      "name": "Portugal",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "CRO",
+      "name": "Croatia",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ESP",
+      "name": "Spain",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "AUT",
+      "name": "Austria",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "SUI",
+      "name": "Switzerland",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ALG",
+      "name": "Algeria",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ARG",
+      "name": "Argentina",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "CPV",
+      "name": "Cape Verde",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "COL",
+      "name": "Colombia",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "GHA",
+      "name": "Ghana",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "AUS",
+      "name": "Australia",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "EGY",
+      "name": "Egypt",
+      "probability": 1.0,
+      "pct": 100.0
+    }
+  ],
+  "group_qualify": [
+    {
+      "id": "RSA",
+      "name": "South Africa",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "CAN",
+      "name": "Canada",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "GER",
+      "name": "Germany",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "PAR",
+      "name": "Paraguay",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "NED",
+      "name": "Netherlands",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "MAR",
+      "name": "Morocco",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BRA",
+      "name": "Brazil",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "JPN",
+      "name": "Japan",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "FRA",
+      "name": "France",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "SWE",
+      "name": "Sweden",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "CIV",
+      "name": "C\u00f4te d'Ivoire",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "NOR",
+      "name": "Norway",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "MEX",
+      "name": "Mexico",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ECU",
+      "name": "Ecuador",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ENG",
+      "name": "England",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "COD",
+      "name": "DR Congo",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "USA",
+      "name": "United States",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "BEL",
+      "name": "Belgium",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "SEN",
+      "name": "Senegal",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "POR",
+      "name": "Portugal",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "CRO",
+      "name": "Croatia",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ESP",
+      "name": "Spain",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "AUT",
+      "name": "Austria",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "SUI",
+      "name": "Switzerland",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ALG",
+      "name": "Algeria",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "ARG",
+      "name": "Argentina",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "CPV",
+      "name": "Cape Verde",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "COL",
+      "name": "Colombia",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "GHA",
+      "name": "Ghana",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "AUS",
+      "name": "Australia",
+      "probability": 1.0,
+      "pct": 100.0
+    },
+    {
+      "id": "EGY",
+      "name": "Egypt",
+      "probability": 1.0,
+      "pct": 100.0
+    }
+  ],
+  "showcase_match": {
+    "home": "Spain",
+    "away": "Argentina",
+    "home_id": "ESP",
+    "away_id": "ARG",
+    "lambda_home": 2.141,
+    "lambda_away": 2.29,
+    "prob_home": 0.375,
+    "prob_draw": 0.1956,
+    "prob_away": 0.4294,
+    "most_likely_scorelines": [
+      {
+        "score": "2-2",
+        "prob": 0.0715
+      },
+      {
+        "score": "1-2",
+        "prob": 0.0668
+      },
+      {
+        "score": "2-1",
+        "prob": 0.0625
+      },
+      {
+        "score": "1-1",
+        "prob": 0.0584
+      },
+      {
+        "score": "2-3",
+        "prob": 0.0546
+      }
+    ]
+  }
+}

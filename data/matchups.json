@@ -1,0 +1,200 @@
+{
+  "ESP_ARG": {
+    "home": "Spain",
+    "away": "Argentina",
+    "home_id": "ESP",
+    "away_id": "ARG",
+    "lambda_home": 2.141,
+    "lambda_away": 2.29,
+    "prob_home": 0.375,
+    "prob_draw": 0.1956,
+    "prob_away": 0.4294,
+    "most_likely_scorelines": [
+      {
+        "score": "2-2",
+        "prob": 0.0715
+      },
+      {
+        "score": "1-2",
+        "prob": 0.0668
+      },
+      {
+        "score": "2-1",
+        "prob": 0.0625
+      },
+      {
+        "score": "1-1",
+        "prob": 0.0584
+      },
+      {
+        "score": "2-3",
+        "prob": 0.0546
+      }
+    ]
+  },
+  "FRA_ENG": {
+    "home": "France",
+    "away": "England",
+    "home_id": "FRA",
+    "away_id": "ENG",
+    "lambda_home": 2.258,
+    "lambda_away": 2.158,
+    "prob_home": 0.4203,
+    "prob_draw": 0.1962,
+    "prob_away": 0.3835,
+    "most_likely_scorelines": [
+      {
+        "score": "2-2",
+        "prob": 0.0717
+      },
+      {
+        "score": "2-1",
+        "prob": 0.0665
+      },
+      {
+        "score": "1-2",
+        "prob": 0.0635
+      },
+      {
+        "score": "1-1",
+        "prob": 0.0589
+      },
+      {
+        "score": "3-2",
+        "prob": 0.054
+      }
+    ]
+  },
+  "BRA_FRA": {
+    "home": "Brazil",
+    "away": "France",
+    "home_id": "BRA",
+    "away_id": "FRA",
+    "lambda_home": 2.089,
+    "lambda_away": 2.32,
+    "prob_home": 0.3599,
+    "prob_draw": 0.1955,
+    "prob_away": 0.4446,
+    "most_likely_scorelines": [
+      {
+        "score": "2-2",
+        "prob": 0.0715
+      },
+      {
+        "score": "1-2",
+        "prob": 0.0684
+      },
+      {
+        "score": "2-1",
+        "prob": 0.0616
+      },
+      {
+        "score": "1-1",
+        "prob": 0.059
+      },
+      {
+        "score": "2-3",
+        "prob": 0.0552
+      }
+    ]
+  },
+  "ENG_ESP": {
+    "home": "England",
+    "away": "Spain",
+    "home_id": "ENG",
+    "away_id": "ESP",
+    "lambda_home": 2.132,
+    "lambda_away": 2.215,
+    "prob_home": 0.3858,
+    "prob_draw": 0.1979,
+    "prob_away": 0.4163,
+    "most_likely_scorelines": [
+      {
+        "score": "2-2",
+        "prob": 0.0722
+      },
+      {
+        "score": "1-2",
+        "prob": 0.0677
+      },
+      {
+        "score": "2-1",
+        "prob": 0.0652
+      },
+      {
+        "score": "1-1",
+        "prob": 0.0611
+      },
+      {
+        "score": "2-3",
+        "prob": 0.0533
+      }
+    ]
+  },
+  "ARG_FRA": {
+    "home": "Argentina",
+    "away": "France",
+    "home_id": "ARG",
+    "away_id": "FRA",
+    "lambda_home": 2.316,
+    "lambda_away": 2.189,
+    "prob_home": 0.4259,
+    "prob_draw": 0.194,
+    "prob_away": 0.3801,
+    "most_likely_scorelines": [
+      {
+        "score": "2-2",
+        "prob": 0.071
+      },
+      {
+        "score": "2-1",
+        "prob": 0.0649
+      },
+      {
+        "score": "1-2",
+        "prob": 0.0613
+      },
+      {
+        "score": "1-1",
+        "prob": 0.056
+      },
+      {
+        "score": "3-2",
+        "prob": 0.0548
+      }
+    ]
+  },
+  "USA_MEX": {
+    "home": "United States",
+    "away": "Mexico",
+    "home_id": "USA",
+    "away_id": "MEX",
+    "lambda_home": 1.606,
+    "lambda_away": 1.457,
+    "prob_home": 0.4129,
+    "prob_draw": 0.2394,
+    "prob_away": 0.3477,
+    "most_likely_scorelines": [
+      {
+        "score": "1-1",
+        "prob": 0.1094
+      },
+      {
+        "score": "2-1",
+        "prob": 0.0879
+      },
+      {
+        "score": "1-2",
+        "prob": 0.0797
+      },
+      {
+        "score": "1-0",
+        "prob": 0.0751
+      },
+      {
+        "score": "0-1",
+        "prob": 0.0681
+      }
+    ]
+  }
+}
