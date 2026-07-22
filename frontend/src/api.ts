@@ -64,6 +64,7 @@ export type FifaSide = {
   name: string | null
   score: number | null
   penalty_score?: number | null
+  picture?: string | null
 }
 
 export type FifaMatch = {

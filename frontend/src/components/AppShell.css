@@ -13,7 +13,7 @@
   z-index: 40;
   padding: 0.85rem 0 0.65rem;
   background:
-    linear-gradient(180deg, rgba(7, 17, 12, 0.96) 0%, rgba(7, 17, 12, 0.88) 70%, transparent 100%);
+    linear-gradient(180deg, rgba(7, 11, 20, 0.96) 0%, rgba(7, 11, 20, 0.88) 70%, transparent 100%);
   backdrop-filter: blur(10px);
 }
 
@@ -50,7 +50,7 @@
 
 .chip.neon {
   color: var(--neon);
-  border-color: rgba(61, 255, 154, 0.35);
+  border-color: rgba(78, 200, 255, 0.35);
 }
 
 .chip.gold {
@@ -88,7 +88,7 @@
 }
 
 .shell-link.is-active {
-  color: #f4fff8;
+  color: var(--bright);
   border-bottom-color: var(--neon);
 }
 
@@ -165,7 +165,7 @@
     right: 0;
     bottom: 0;
     z-index: 50;
-    background: rgba(6, 16, 11, 0.96);
+    background: rgba(6, 10, 18, 0.96);
     border-top: 1px solid var(--line);
     backdrop-filter: blur(12px);
     padding: 0.35rem 0.25rem calc(0.35rem + env(safe-area-inset-bottom));

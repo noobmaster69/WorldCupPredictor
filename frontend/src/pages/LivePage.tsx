@@ -9,8 +9,16 @@ export function LivePage() {
     <div>
       <PageHeader
         kicker="Menu · Live"
-        title="Scores & remaining ties"
-        copy="Official FIFA calendar feed — refresh anytime for the latest scorelines."
+        title={
+          fifa && fifa.counts.remaining === 0
+            ? 'Final scoreboard'
+            : 'Scores & remaining ties'
+        }
+        copy={
+          fifa && fifa.counts.remaining === 0
+            ? 'World Cup 2026 is complete — browse the last results from the official FIFA feed.'
+            : 'Official FIFA calendar feed — refresh anytime for the latest scorelines.'
+        }
         actions={
           <button
             type="button"

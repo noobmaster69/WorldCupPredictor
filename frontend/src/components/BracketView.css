@@ -1,16 +1,66 @@
-.bracket-stages {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-  gap: 1rem;
+.bracket-view {
+  --b-gap: 0.85rem;
 }
 
-.bracket-stage h3 {
-  margin: 0 0 0.75rem;
+.bracket-rail {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(200px, 1fr);
+  gap: 0;
+  overflow-x: auto;
+  padding: 0.35rem 0 1rem;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+}
+
+.bracket-stage {
+  position: relative;
+  padding: 0 1rem 0 0;
+  scroll-snap-align: start;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.bracket-stage:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 2.6rem;
+  right: 0;
+  bottom: 0.5rem;
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    var(--line) 12%,
+    var(--line) 88%,
+    transparent
+  );
+}
+
+.bracket-stage-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+  padding-right: 0.75rem;
+}
+
+.bracket-stage-head h3 {
+  margin: 0;
   font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--neon);
   font-weight: 500;
+}
+
+.bracket-stage-head span {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  color: var(--gold-dim);
+  letter-spacing: 0.04em;
 }
 
 .bracket-stage ul {
@@ -19,42 +69,151 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
+  gap: var(--b-gap);
+  flex: 1;
+  justify-content: space-evenly;
 }
 
-.bracket-stage li {
-  border-top: 1px solid var(--line);
-  padding: 0.55rem 0 0.2rem;
+.b-match {
+  position: relative;
+  padding: 0.65rem 0.7rem 0.55rem;
+  background: linear-gradient(160deg, rgba(18, 28, 48, 0.85), rgba(10, 16, 28, 0.55));
+  border: 1px solid var(--line);
+  border-left: 3px solid rgba(78, 200, 255, 0.35);
+  animation: champ-rise 0.45s ease both;
 }
 
-.bracket-stage li.scheduled {
-  border-color: var(--gold-dim);
+.b-match.scheduled {
+  border-left-color: var(--gold-dim);
+  opacity: 0.85;
+}
+
+.b-match.is-final {
+  border-color: rgba(240, 199, 94, 0.45);
+  border-left-color: var(--gold);
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(240, 199, 94, 0.12), transparent 70%),
+    linear-gradient(160deg, rgba(28, 24, 12, 0.9), rgba(10, 16, 28, 0.7));
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+.b-champ-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-bottom: 0.55rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid rgba(240, 199, 94, 0.28);
+}
+
+.b-champ-banner span {
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.b-champ-banner strong {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--bright);
+  letter-spacing: 0.02em;
 }
 
 .b-side {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 0.5rem;
   font-size: 0.88rem;
   color: var(--fog);
+  padding: 0.18rem 0;
 }
 
-.b-side .won {
-  color: #f4fff8;
+.b-side.won {
+  color: var(--bright);
   font-weight: 700;
+}
+
+.b-side.lost {
+  opacity: 0.55;
+}
+
+.b-team {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.b-team img {
+  width: 18px;
+  height: 18px;
+  border-radius: 2px;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.b-flag-fallback {
+  width: 18px;
+  height: 18px;
+  border-radius: 2px;
+  background: rgba(78, 200, 255, 0.12);
+  flex-shrink: 0;
 }
 
 .b-side em {
   font-style: normal;
   font-variant-numeric: tabular-nums;
   color: var(--gold);
+  font-weight: 600;
+  min-width: 1.1rem;
+  text-align: right;
+}
+
+.b-side.lost em {
+  color: var(--muted);
+}
+
+.b-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  margin-top: 0.35rem;
+  padding-top: 0.3rem;
+  border-top: 1px solid rgba(78, 200, 255, 0.1);
 }
 
 .b-score {
-  display: block;
-  margin-top: 0.25rem;
   font-size: 0.68rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
+}
+
+.b-venue {
+  font-size: 0.65rem;
+  color: var(--muted);
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bracket-stage.stage-final ul,
+.bracket-stage.stage-3rd ul,
+.bracket-stage.stage-sf ul {
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+@media (max-width: 720px) {
+  .bracket-rail {
+    grid-auto-columns: minmax(78vw, 240px);
+  }
+
+  .bracket-stage {
+    padding-right: 0.85rem;
+  }
 }

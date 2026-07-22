@@ -53,7 +53,7 @@
 .matchup strong {
   display: block;
   font-size: 1.15rem;
-  color: #f4fff8;
+  color: var(--bright);
   margin: 0.2rem 0;
 }
 
@@ -132,7 +132,7 @@
   display: flex;
   justify-content: space-between;
   padding: 0.45rem 0;
-  border-bottom: 1px solid rgba(61, 255, 154, 0.1);
+  border-bottom: 1px solid rgba(78, 200, 255, 0.12);
   font-variant-numeric: tabular-nums;
 }
 
