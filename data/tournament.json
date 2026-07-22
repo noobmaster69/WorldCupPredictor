@@ -2,12 +2,12 @@
   "source": "api.fifa.com",
   "competition_id": "17",
   "season_id": "285023",
-  "fetched_at": "2026-07-21T23:03:27.422338+00:00",
+  "fetched_at": "2026-07-21T22:42:38.383096+00:00",
   "counts": {
     "total": 104,
     "finished": 104,
     "remaining": 0,
-    "live": 8
+    "live": 7
   },
   "matches": [
     {
@@ -3348,7 +3348,7 @@
       "match_number": null,
       "date": "2026-07-21T22:30:00Z",
       "local_date": "2026-07-21T19:30:00Z",
-      "match_time": "34'",
+      "match_time": "13'",
       "status_code": 3,
       "status": "live",
       "stage": "Regular Season",
@@ -3380,7 +3380,7 @@
       "match_number": null,
       "date": "2026-07-21T21:30:00Z",
       "local_date": "2026-07-21T16:30:00Z",
-      "match_time": "71'",
+      "match_time": "50'",
       "status_code": 3,
       "status": "live",
       "stage": "Regular Season",
@@ -3412,7 +3412,7 @@
       "match_number": null,
       "date": "2026-07-21T22:30:00Z",
       "local_date": "2026-07-21T19:30:00Z",
-      "match_time": "30'",
+      "match_time": "10'",
       "status_code": 3,
       "status": "live",
       "stage": "Regular Season",
@@ -3444,7 +3444,7 @@
       "match_number": null,
       "date": "2026-07-21T22:30:00Z",
       "local_date": "2026-07-21T19:30:00Z",
-      "match_time": "33'",
+      "match_time": "12'",
       "status_code": 3,
       "status": "live",
       "stage": "Regular Season",
@@ -3469,67 +3469,35 @@
       "attendance": null
     },
     {
-      "id": "2hpfii2uozkj7izpdrujqx6ok",
-      "id_stage": "b935amif7f58n1vbvewnjophw",
-      "id_competition": "2000000081",
-      "id_season": "b8kaz0tks262ypfye6pj6dpuc",
-      "match_number": null,
-      "date": "2026-07-21T23:00:00Z",
-      "local_date": "2026-07-21T19:00:00Z",
-      "match_time": "4'",
-      "status_code": 3,
-      "status": "live",
-      "stage": "Regular Season",
-      "group": null,
-      "group_name": null,
-      "home": {
-        "id": "IND",
-        "name": "Independiente",
-        "score": 0,
-        "penalty_score": null,
-        "picture": "https://api.fifa.com/api/v3/picture/teams-{format}-{size}/400165607"
-      },
-      "away": {
-        "id": "RPO",
-        "name": "Real Potos\u00ed",
-        "score": 0,
-        "penalty_score": null,
-        "picture": "https://api.fifa.com/api/v3/picture/teams-{format}-{size}/2147483473"
-      },
-      "winner": null,
-      "venue": "Estadio Ol\u00edmpico Patria",
-      "attendance": null
-    },
-    {
-      "id": "6k5hskayzaiblap2or04m3or8",
+      "id": "6kxpzi0vak9xr1se53gni9ses",
       "id_stage": "9rj6gpgep6eci7jgwy0z5c8b8",
       "id_competition": "byhmntnl1b4lxw0zz21im3zkd",
       "id_season": "9prjad9ovmr1nb6n24qbb5vkk",
       "match_number": null,
-      "date": "2026-07-21T23:00:00Z",
-      "local_date": "2026-07-21T18:00:00Z",
-      "match_time": "3'",
+      "date": "2026-07-21T21:00:00Z",
+      "local_date": "2026-07-21T16:00:00Z",
+      "match_time": "82'",
       "status_code": 3,
       "status": "live",
       "stage": "Play-offs",
       "group": null,
       "group_name": null,
       "home": {
-        "id": "TOL",
-        "name": "Deportes Tolima",
-        "score": 0,
+        "id": "NAC",
+        "name": "Atl\u00e9tico Nacional",
+        "score": 2,
         "penalty_score": null,
-        "picture": "https://api.fifa.com/api/v3/picture/teams-{format}-{size}/44212"
+        "picture": "https://api.fifa.com/api/v3/picture/teams-{format}-{size}/1914840"
       },
       "away": {
-        "id": "QUI",
-        "name": "Deportes Quind\u00edo",
+        "id": "TIG",
+        "name": "Tigres",
         "score": 0,
         "penalty_score": null,
-        "picture": "https://api.fifa.com/api/v3/picture/teams-{format}-{size}/400191987"
+        "picture": "https://api.fifa.com/api/v3/picture/teams-{format}-{size}/2000019526"
       },
       "winner": null,
-      "venue": "Estadio Manuel Murillo Toro",
+      "venue": "Estadio Cincuentenario",
       "attendance": null
     },
     {
@@ -3540,7 +3508,7 @@
       "match_number": null,
       "date": "2026-07-21T22:00:00Z",
       "local_date": "2026-07-21T17:00:00Z",
-      "match_time": "0'",
+      "match_time": "42'",
       "status_code": 3,
       "status": "live",
       "stage": "Play-offs",
@@ -3572,7 +3540,7 @@
       "match_number": null,
       "date": "2026-07-21T22:00:00Z",
       "local_date": "2026-07-21T19:00:00Z",
-      "match_time": "0'",
+      "match_time": "41'",
       "status_code": 3,
       "status": "live",
       "stage": "Knockout Round Play-offs",
@@ -3588,7 +3556,7 @@
       "away": {
         "id": "TIG",
         "name": "Tigre",
-        "score": 2,
+        "score": 1,
         "penalty_score": null,
         "picture": "https://api.fifa.com/api/v3/picture/teams-{format}-{size}/2147481866"
       },
