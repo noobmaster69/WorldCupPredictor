@@ -15,6 +15,9 @@ const NAV = [
 export function AppShell() {
   const { error, clearError, fifa, loading } = useAppData()
   const remaining = fifa?.counts.remaining ?? null
+  const complete =
+    !!fifa && fifa.counts.remaining === 0 && fifa.counts.finished >= fifa.counts.total
+  const championId = fifa?.bracket?.Final?.[0]?.winner ?? null
 
   return (
     <div className="shell">
@@ -28,13 +31,15 @@ export function AppShell() {
               <span className="chip">Loading…</span>
             ) : fifa ? (
               <>
-                <span className="chip neon">FIFA live</span>
+                <span className="chip neon">{complete ? 'Complete' : 'FIFA live'}</span>
                 <span className="chip">
                   {fifa.counts.finished}/{fifa.counts.total} done
                 </span>
-                {remaining != null && remaining > 0 && (
+                {complete && championId ? (
+                  <span className="chip gold">{championId} champs</span>
+                ) : remaining != null && remaining > 0 ? (
                   <span className="chip gold">{remaining} left</span>
-                )}
+                ) : null}
               </>
             ) : (
               <span className="chip">Offline model</span>
@@ -71,7 +76,7 @@ export function AppShell() {
       </main>
 
       <footer className="shell-footer">
-        <p>MonteCup · FIFA API · Elo × Poisson × Monte Carlo · WC 2026</p>
+        <p>MonteCup · FIFA API · Elo × Poisson × Monte Carlo · WC 2026 complete</p>
         <p className="muted">
           Scores from api.fifa.com. Predictions are estimates, not official odds.
         </p>

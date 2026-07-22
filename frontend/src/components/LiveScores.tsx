@@ -76,7 +76,10 @@ export function LiveScores({ data, onRefresh, refreshing, embedded }: Props) {
         <div>
           <h3>Up next</h3>
           {spotlight.length === 0 ? (
-            <p className="empty">No remaining matches — tournament complete.</p>
+            <p className="empty">
+              Tournament complete — Spain are World Cup 2026 champions. See Home for a
+              full summary and the schedule of upcoming competitions in other divisions.
+            </p>
           ) : (
             <ul className="match-list">
               {spotlight.map((m) => (

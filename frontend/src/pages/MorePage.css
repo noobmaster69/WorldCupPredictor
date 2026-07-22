@@ -17,7 +17,7 @@
 
 .more-link h3 {
   margin: 0 0 0.35rem;
-  color: #f4fff8;
+  color: var(--bright);
   font-size: 1.1rem;
 }
 

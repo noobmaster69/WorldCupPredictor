@@ -82,7 +82,7 @@
 }
 
 .sides .won {
-  color: #f4fff8;
+  color: var(--bright);
   font-weight: 600;
 }
 

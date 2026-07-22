@@ -18,7 +18,7 @@
 
 .team-card h3 {
   margin: 0;
-  color: #f4fff8;
+  color: var(--bright);
   font-size: 1.05rem;
 }
 

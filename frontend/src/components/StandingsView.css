@@ -39,7 +39,7 @@
 }
 
 .standings-grid tr.qualify td {
-  color: #f4fff8;
+  color: var(--bright);
 }
 
 .standings-grid tr.qualify td:last-child {

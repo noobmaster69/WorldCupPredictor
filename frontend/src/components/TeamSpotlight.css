@@ -20,7 +20,7 @@
 .spot-card h3 {
   margin: 0;
   font-size: 1.05rem;
-  color: #f4fff8;
+  color: var(--bright);
 }
 
 .spot-card header span {
